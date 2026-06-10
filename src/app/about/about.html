@@ -1,0 +1,42 @@
+<div class="container text-center">
+  <div class="row">
+    <div class="col">
+      <img src="https://c4.wallpaperflare.com/wallpaper/858/348/52/kettuvallam-houseboat-kerala-india-wallpaper-preview.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="col">
+      <p><p>
+<b>Why Visit Kerala?</b><br><br>
+
+ Famous for beautiful backwaters and houseboat cruises,<br>
+
+ Home to breathtaking hill stations like Munnar and Wayanad,<br>
+
+ Known for pristine beaches such as Kovalam and Varkala, <br>
+
+ Rich cultural heritage featuring Kathakali, Theyyam, and traditional festivals, <br>
+
+ World-renowned destination for Ayurveda and wellness tourism, <br>
+
+ Abundant wildlife sanctuaries and national parks, <br>
+
+ Delicious cuisine with unique flavors and spices, <br>
+
+Warm hospitality that makes every visitor feel at home
+</p>
+    </div>
+    
+  </div>
+</div>
+<div class="container text-center">
+  <div class="row">
+    @for (item of cardData; track item.id) {
+  <div class="col">
+      <app-card [data]="item"></app-card>
+      
+    </div>
+} @empty {
+  <li>There are no items.</li>
+}
+    
+  </div>
+</div>
